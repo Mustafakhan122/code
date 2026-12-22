@@ -1,0 +1,16 @@
+name: Verify daily practice setup
+on:
+  push:
+    paths:
+      - '.github/workflows/setup-check.yml'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+      - name: Preview and check push access
+        run: |
+          python3 daily.py --preview
+          git push --dry-run origin HEAD:refs/heads/main
