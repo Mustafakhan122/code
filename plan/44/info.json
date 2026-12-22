@@ -1,0 +1,9 @@
+{
+  "day": 44,
+  "scheduled_date": "2027-02-04",
+  "kind": "general",
+  "title": "Single transaction return",
+  "slug": "general-22",
+  "statement": "Given nonempty prices, compute the maximum profit from buying before selling, or zero.",
+  "tests": 4
+}

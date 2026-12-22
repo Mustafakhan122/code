@@ -1,0 +1,9 @@
+{
+  "day": 16,
+  "scheduled_date": "2027-01-07",
+  "kind": "general",
+  "title": "Make change with fewest coins",
+  "slug": "general-08",
+  "statement": "Given positive coin denominations and amount, return the fewest reusable coins or -1.",
+  "tests": 4
+}

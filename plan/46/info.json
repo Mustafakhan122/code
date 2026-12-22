@@ -1,0 +1,9 @@
+{
+  "day": 46,
+  "scheduled_date": "2027-02-06",
+  "kind": "general",
+  "title": "Clean-text palindrome",
+  "slug": "general-23",
+  "statement": "Return whether a string reads the same backwards after ignoring case and non-alphanumeric characters.",
+  "tests": 4
+}

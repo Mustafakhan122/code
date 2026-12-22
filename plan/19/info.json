@@ -1,0 +1,9 @@
+{
+  "day": 19,
+  "scheduled_date": "2027-01-10",
+  "kind": "leetcode-style",
+  "title": "Single Number",
+  "slug": "single-number",
+  "statement": "Every value appears twice except one. Return it.",
+  "tests": 3
+}

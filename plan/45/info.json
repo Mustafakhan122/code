@@ -1,0 +1,9 @@
+{
+  "day": 45,
+  "scheduled_date": "2027-02-05",
+  "kind": "leetcode-style",
+  "title": "Merge Intervals",
+  "slug": "merge-intervals",
+  "statement": "Merge overlapping intervals (touching ones overlap) and return them sorted.",
+  "tests": 3
+}

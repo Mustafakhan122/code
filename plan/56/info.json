@@ -1,0 +1,9 @@
+{
+  "day": 56,
+  "scheduled_date": "2027-02-16",
+  "kind": "general",
+  "title": "Identify majority vote",
+  "slug": "general-28",
+  "statement": "Return the value appearing more than half the time.",
+  "tests": 3
+}

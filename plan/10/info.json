@@ -1,0 +1,9 @@
+{
+  "day": 10,
+  "scheduled_date": "2027-01-01",
+  "kind": "general",
+  "title": "Longest distinct-character segment",
+  "slug": "general-05",
+  "statement": "Return the length of the longest contiguous substring with no duplicate characters.",
+  "tests": 5
+}

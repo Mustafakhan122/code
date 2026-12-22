@@ -1,0 +1,9 @@
+{
+  "day": 49,
+  "scheduled_date": "2027-02-09",
+  "kind": "leetcode-style",
+  "title": "Top K Frequent Elements",
+  "slug": "top-k-frequent-elements",
+  "statement": "Return the k most frequent values, sorted ascending. The answer is unique.",
+  "tests": 3
+}

@@ -1,0 +1,9 @@
+{
+  "day": 3,
+  "scheduled_date": "2026-12-25",
+  "kind": "leetcode-style",
+  "title": "Valid Parentheses",
+  "slug": "valid-parentheses",
+  "statement": "Given a string of brackets, return True if it is properly closed and nested.",
+  "tests": 6
+}

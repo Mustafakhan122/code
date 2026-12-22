@@ -1,0 +1,9 @@
+{
+  "day": 22,
+  "scheduled_date": "2027-01-13",
+  "kind": "general",
+  "title": "Find the kth highest score",
+  "slug": "general-11",
+  "statement": "Return the kth largest integer in a nonempty list.",
+  "tests": 3
+}

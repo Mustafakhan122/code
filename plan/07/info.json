@@ -1,0 +1,9 @@
+{
+  "day": 7,
+  "scheduled_date": "2026-12-29",
+  "kind": "leetcode-style",
+  "title": "Valid Anagram",
+  "slug": "valid-anagram",
+  "statement": "Return True if t is an anagram of s.",
+  "tests": 3
+}

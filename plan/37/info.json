@@ -1,0 +1,9 @@
+{
+  "day": 37,
+  "scheduled_date": "2027-01-28",
+  "kind": "leetcode-style",
+  "title": "Container With Most Water",
+  "slug": "container-with-most-water",
+  "statement": "Given n nonnegative heights, maximize (j-i) times min(height[i], height[j]) over i < j.",
+  "tests": 3
+}

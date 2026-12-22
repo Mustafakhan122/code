@@ -1,0 +1,9 @@
+{
+  "day": 40,
+  "scheduled_date": "2027-01-31",
+  "kind": "general",
+  "title": "Find repeated values",
+  "slug": "general-20",
+  "statement": "Return whether a list contains any repeated value.",
+  "tests": 3
+}

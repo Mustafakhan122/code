@@ -1,0 +1,542 @@
+[
+  {
+    "day": 1,
+    "scheduled_date": "2026-12-23",
+    "kind": "leetcode-style",
+    "title": "Two Sum",
+    "slug": "two-sum",
+    "statement": "Given nums and target, exactly one pair sums to target. Return the two indices in increasing order.",
+    "tests": 5
+  },
+  {
+    "day": 2,
+    "scheduled_date": "2026-12-24",
+    "kind": "general",
+    "title": "Increment a digit sequence",
+    "slug": "general-01",
+    "statement": "Add one to a nonnegative integer represented by a list of digits.",
+    "tests": 4
+  },
+  {
+    "day": 3,
+    "scheduled_date": "2026-12-25",
+    "kind": "leetcode-style",
+    "title": "Valid Parentheses",
+    "slug": "valid-parentheses",
+    "statement": "Given a string of brackets, return True if it is properly closed and nested.",
+    "tests": 6
+  },
+  {
+    "day": 4,
+    "scheduled_date": "2026-12-26",
+    "kind": "general",
+    "title": "Find a shared starting prefix",
+    "slug": "general-02",
+    "statement": "Return the longest common prefix of a nonempty list of strings.",
+    "tests": 4
+  },
+  {
+    "day": 5,
+    "scheduled_date": "2026-12-27",
+    "kind": "leetcode-style",
+    "title": "Contains Duplicate",
+    "slug": "contains-duplicate",
+    "statement": "Return True if any value appears twice in nums.",
+    "tests": 3
+  },
+  {
+    "day": 6,
+    "scheduled_date": "2026-12-28",
+    "kind": "general",
+    "title": "Move zeros to the end",
+    "slug": "general-03",
+    "statement": "Return a list with all zeros after nonzeros, preserving the order of nonzeros.",
+    "tests": 3
+  },
+  {
+    "day": 7,
+    "scheduled_date": "2026-12-29",
+    "kind": "leetcode-style",
+    "title": "Valid Anagram",
+    "slug": "valid-anagram",
+    "statement": "Return True if t is an anagram of s.",
+    "tests": 3
+  },
+  {
+    "day": 8,
+    "scheduled_date": "2026-12-30",
+    "kind": "general",
+    "title": "Multiply values except current",
+    "slug": "general-04",
+    "statement": "Return the product of all other elements for every index without division.",
+    "tests": 4
+  },
+  {
+    "day": 9,
+    "scheduled_date": "2026-12-31",
+    "kind": "leetcode-style",
+    "title": "Best Time To Buy And Sell Stock",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "statement": "Given nonempty daily prices, return the maximum profit from one buy followed by one sale on a later day. Return 0 if no profit is possible.",
+    "tests": 4
+  },
+  {
+    "day": 10,
+    "scheduled_date": "2027-01-01",
+    "kind": "general",
+    "title": "Longest distinct-character segment",
+    "slug": "general-05",
+    "statement": "Return the length of the longest contiguous substring with no duplicate characters.",
+    "tests": 5
+  },
+  {
+    "day": 11,
+    "scheduled_date": "2027-01-02",
+    "kind": "leetcode-style",
+    "title": "Valid Palindrome",
+    "slug": "valid-palindrome",
+    "statement": "Ignoring case and non alphanumeric characters, return True if s is a palindrome.",
+    "tests": 4
+  },
+  {
+    "day": 12,
+    "scheduled_date": "2027-01-03",
+    "kind": "general",
+    "title": "Choose two container walls",
+    "slug": "general-06",
+    "statement": "Given line heights, maximize distance times the shorter height over all pairs.",
+    "tests": 3
+  },
+  {
+    "day": 13,
+    "scheduled_date": "2027-01-04",
+    "kind": "leetcode-style",
+    "title": "Binary Search",
+    "slug": "binary-search",
+    "statement": "Given sorted distinct nums and target, return its index or -1.",
+    "tests": 3
+  },
+  {
+    "day": 14,
+    "scheduled_date": "2027-01-05",
+    "kind": "general",
+    "title": "Find zero-sum triples",
+    "slug": "general-07",
+    "statement": "Return the distinct sorted triples whose values sum to zero, with the result sorted.",
+    "tests": 3
+  },
+  {
+    "day": 15,
+    "scheduled_date": "2027-01-06",
+    "kind": "leetcode-style",
+    "title": "Maximum Subarray",
+    "slug": "maximum-subarray",
+    "statement": "Return the largest sum of a non empty contiguous subarray.",
+    "tests": 3
+  },
+  {
+    "day": 16,
+    "scheduled_date": "2027-01-07",
+    "kind": "general",
+    "title": "Make change with fewest coins",
+    "slug": "general-08",
+    "statement": "Given positive coin denominations and amount, return the fewest reusable coins or -1.",
+    "tests": 4
+  },
+  {
+    "day": 17,
+    "scheduled_date": "2027-01-08",
+    "kind": "leetcode-style",
+    "title": "Climbing Stairs",
+    "slug": "climbing-stairs",
+    "statement": "Count ways to climb n stairs taking 1 or 2 steps.",
+    "tests": 5
+  },
+  {
+    "day": 18,
+    "scheduled_date": "2027-01-09",
+    "kind": "general",
+    "title": "Select nonadjacent rewards",
+    "slug": "general-09",
+    "statement": "Return the largest sum of nonadjacent nonnegative values.",
+    "tests": 4
+  },
+  {
+    "day": 19,
+    "scheduled_date": "2027-01-10",
+    "kind": "leetcode-style",
+    "title": "Single Number",
+    "slug": "single-number",
+    "statement": "Every value appears twice except one. Return it.",
+    "tests": 3
+  },
+  {
+    "day": 20,
+    "scheduled_date": "2027-01-11",
+    "kind": "general",
+    "title": "Combine overlapping intervals",
+    "slug": "general-10",
+    "statement": "Merge overlapping or touching intervals and return them sorted.",
+    "tests": 3
+  },
+  {
+    "day": 21,
+    "scheduled_date": "2027-01-12",
+    "kind": "leetcode-style",
+    "title": "Majority Element",
+    "slug": "majority-element",
+    "statement": "Return the value appearing more than half the time.",
+    "tests": 3
+  },
+  {
+    "day": 22,
+    "scheduled_date": "2027-01-13",
+    "kind": "general",
+    "title": "Find the kth highest score",
+    "slug": "general-11",
+    "statement": "Return the kth largest integer in a nonempty list.",
+    "tests": 3
+  },
+  {
+    "day": 23,
+    "scheduled_date": "2027-01-14",
+    "kind": "leetcode-style",
+    "title": "Missing Number",
+    "slug": "missing-number",
+    "statement": "nums has n distinct values from 0..n. Return the missing one.",
+    "tests": 3
+  },
+  {
+    "day": 24,
+    "scheduled_date": "2027-01-15",
+    "kind": "general",
+    "title": "Most frequent values",
+    "slug": "general-12",
+    "statement": "Return the k most frequent values in ascending order. The selected set is unique.",
+    "tests": 3
+  },
+  {
+    "day": 25,
+    "scheduled_date": "2027-01-16",
+    "kind": "leetcode-style",
+    "title": "Fizz Buzz",
+    "slug": "fizz-buzz",
+    "statement": "Return strings for the integers from 1 to n, replacing multiples of 3 with Fizz, of 5 with Buzz and of both with FizzBuzz.",
+    "tests": 3
+  },
+  {
+    "day": 26,
+    "scheduled_date": "2027-01-17",
+    "kind": "general",
+    "title": "Longest consecutive run",
+    "slug": "general-13",
+    "statement": "Return the length of the longest run of consecutive integers in the list.",
+    "tests": 3
+  },
+  {
+    "day": 27,
+    "scheduled_date": "2027-01-18",
+    "kind": "leetcode-style",
+    "title": "Plus One",
+    "slug": "plus-one",
+    "statement": "digits is a non negative integer as a digit list. Add one and return the list.",
+    "tests": 4
+  },
+  {
+    "day": 28,
+    "scheduled_date": "2027-01-19",
+    "kind": "general",
+    "title": "Search a shifted sorted list",
+    "slug": "general-14",
+    "statement": "Find a target in a rotated sorted list of distinct integers, or return -1.",
+    "tests": 4
+  },
+  {
+    "day": 29,
+    "scheduled_date": "2027-01-20",
+    "kind": "leetcode-style",
+    "title": "Longest Common Prefix",
+    "slug": "longest-common-prefix",
+    "statement": "Return the longest common prefix of a non empty list of strings.",
+    "tests": 4
+  },
+  {
+    "day": 30,
+    "scheduled_date": "2027-01-21",
+    "kind": "general",
+    "title": "Count land regions",
+    "slug": "general-15",
+    "statement": "Count four-connected regions of 1s in a list of strings with 0s and 1s.",
+    "tests": 4
+  },
+  {
+    "day": 31,
+    "scheduled_date": "2027-01-22",
+    "kind": "leetcode-style",
+    "title": "Move Zeroes",
+    "slug": "move-zeroes",
+    "statement": "Return a list with all zeroes moved to the end, keeping other order.",
+    "tests": 3
+  },
+  {
+    "day": 32,
+    "scheduled_date": "2027-01-23",
+    "kind": "general",
+    "title": "Days until warmer",
+    "slug": "general-16",
+    "statement": "For every temperature, count days until a strictly warmer temperature or use zero.",
+    "tests": 3
+  },
+  {
+    "day": 33,
+    "scheduled_date": "2027-01-24",
+    "kind": "leetcode-style",
+    "title": "Product Of Array Except Self",
+    "slug": "product-of-array-except-self",
+    "statement": "Return a list where item i is the product of all other items. No division.",
+    "tests": 4
+  },
+  {
+    "day": 34,
+    "scheduled_date": "2027-01-25",
+    "kind": "general",
+    "title": "Count grid paths",
+    "slug": "general-17",
+    "statement": "Count paths through an m by n grid moving only down or right.",
+    "tests": 3
+  },
+  {
+    "day": 35,
+    "scheduled_date": "2027-01-26",
+    "kind": "leetcode-style",
+    "title": "Longest Substring Without Repeating Characters",
+    "slug": "longest-substring-without-repeating-characters",
+    "statement": "Return the length of the longest substring with no repeated character.",
+    "tests": 5
+  },
+  {
+    "day": 36,
+    "scheduled_date": "2027-01-27",
+    "kind": "general",
+    "title": "Find a pair with a given total",
+    "slug": "general-18",
+    "statement": "Given integers and a target, return indices of the two values that sum to the target. Exactly one pair exists.",
+    "tests": 5
+  },
+  {
+    "day": 37,
+    "scheduled_date": "2027-01-28",
+    "kind": "leetcode-style",
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "statement": "Given n nonnegative heights, maximize (j-i) times min(height[i], height[j]) over i < j.",
+    "tests": 3
+  },
+  {
+    "day": 38,
+    "scheduled_date": "2027-01-29",
+    "kind": "general",
+    "title": "Check nested brackets",
+    "slug": "general-19",
+    "statement": "Return whether a string of round, square and curly brackets is correctly nested.",
+    "tests": 6
+  },
+  {
+    "day": 39,
+    "scheduled_date": "2027-01-30",
+    "kind": "leetcode-style",
+    "title": "Three Sum",
+    "slug": "3sum",
+    "statement": "Return all distinct triples of values at different indices whose sum is 0. Sort each triple, then sort the list of triples. Use lists, not tuples.",
+    "tests": 3
+  },
+  {
+    "day": 40,
+    "scheduled_date": "2027-01-31",
+    "kind": "general",
+    "title": "Find repeated values",
+    "slug": "general-20",
+    "statement": "Return whether a list contains any repeated value.",
+    "tests": 3
+  },
+  {
+    "day": 41,
+    "scheduled_date": "2027-02-01",
+    "kind": "leetcode-style",
+    "title": "Coin Change",
+    "slug": "coin-change",
+    "statement": "Given a list of positive coin values and a nonnegative target, return the fewest coins that sum to the target. Reuse is allowed. Return -1 if impossible.",
+    "tests": 4
+  },
+  {
+    "day": 42,
+    "scheduled_date": "2027-02-02",
+    "kind": "general",
+    "title": "Compare letter inventories",
+    "slug": "general-21",
+    "statement": "Return whether two strings contain the same characters with equal counts.",
+    "tests": 3
+  },
+  {
+    "day": 43,
+    "scheduled_date": "2027-02-03",
+    "kind": "leetcode-style",
+    "title": "House Robber",
+    "slug": "house-robber",
+    "statement": "Given a row of nonnegative numbers, return the maximum sum from a subset of nonadjacent positions.",
+    "tests": 4
+  },
+  {
+    "day": 44,
+    "scheduled_date": "2027-02-04",
+    "kind": "general",
+    "title": "Single transaction return",
+    "slug": "general-22",
+    "statement": "Given nonempty prices, compute the maximum profit from buying before selling, or zero.",
+    "tests": 4
+  },
+  {
+    "day": 45,
+    "scheduled_date": "2027-02-05",
+    "kind": "leetcode-style",
+    "title": "Merge Intervals",
+    "slug": "merge-intervals",
+    "statement": "Merge overlapping intervals (touching ones overlap) and return them sorted.",
+    "tests": 3
+  },
+  {
+    "day": 46,
+    "scheduled_date": "2027-02-06",
+    "kind": "general",
+    "title": "Clean-text palindrome",
+    "slug": "general-23",
+    "statement": "Return whether a string reads the same backwards after ignoring case and non-alphanumeric characters.",
+    "tests": 4
+  },
+  {
+    "day": 47,
+    "scheduled_date": "2027-02-07",
+    "kind": "leetcode-style",
+    "title": "Kth Largest Element",
+    "slug": "kth-largest-element-in-an-array",
+    "statement": "Return the kth largest value in nums.",
+    "tests": 3
+  },
+  {
+    "day": 48,
+    "scheduled_date": "2027-02-08",
+    "kind": "general",
+    "title": "Locate a sorted record",
+    "slug": "general-24",
+    "statement": "Return the index of a target in a sorted list of distinct integers, or -1.",
+    "tests": 3
+  },
+  {
+    "day": 49,
+    "scheduled_date": "2027-02-09",
+    "kind": "leetcode-style",
+    "title": "Top K Frequent Elements",
+    "slug": "top-k-frequent-elements",
+    "statement": "Return the k most frequent values, sorted ascending. The answer is unique.",
+    "tests": 3
+  },
+  {
+    "day": 50,
+    "scheduled_date": "2027-02-10",
+    "kind": "general",
+    "title": "Best contiguous score",
+    "slug": "general-25",
+    "statement": "Return the largest sum of a nonempty contiguous subarray.",
+    "tests": 3
+  },
+  {
+    "day": 51,
+    "scheduled_date": "2027-02-11",
+    "kind": "leetcode-style",
+    "title": "Longest Consecutive Sequence",
+    "slug": "longest-consecutive-sequence",
+    "statement": "Return the length of the longest run of consecutive integers.",
+    "tests": 3
+  },
+  {
+    "day": 52,
+    "scheduled_date": "2027-02-12",
+    "kind": "general",
+    "title": "Count staircase routes",
+    "slug": "general-26",
+    "statement": "Count ways to climb n stairs using steps of one or two.",
+    "tests": 5
+  },
+  {
+    "day": 53,
+    "scheduled_date": "2027-02-13",
+    "kind": "leetcode-style",
+    "title": "Search In Rotated Sorted Array",
+    "slug": "search-in-rotated-sorted-array",
+    "statement": "nums is a rotated sorted array of distinct values. Return the index of target or -1.",
+    "tests": 4
+  },
+  {
+    "day": 54,
+    "scheduled_date": "2027-02-14",
+    "kind": "general",
+    "title": "Find an unpaired value",
+    "slug": "general-27",
+    "statement": "All integers occur twice except one. Return the unpaired integer.",
+    "tests": 3
+  },
+  {
+    "day": 55,
+    "scheduled_date": "2027-02-15",
+    "kind": "leetcode-style",
+    "title": "Number Of Islands",
+    "slug": "number-of-islands",
+    "statement": "grid is a list of strings of 1 (land) and 0 (water). Count 4-connected islands.",
+    "tests": 4
+  },
+  {
+    "day": 56,
+    "scheduled_date": "2027-02-16",
+    "kind": "general",
+    "title": "Identify majority vote",
+    "slug": "general-28",
+    "statement": "Return the value appearing more than half the time.",
+    "tests": 3
+  },
+  {
+    "day": 57,
+    "scheduled_date": "2027-02-17",
+    "kind": "leetcode-style",
+    "title": "Daily Temperatures",
+    "slug": "daily-temperatures",
+    "statement": "For each temperature in a list, return the number of days until the next strictly warmer day. Use 0 if no warmer day exists.",
+    "tests": 3
+  },
+  {
+    "day": 58,
+    "scheduled_date": "2027-02-18",
+    "kind": "general",
+    "title": "Find a missing label",
+    "slug": "general-29",
+    "statement": "Given n distinct labels in 0 through n, return the missing label.",
+    "tests": 3
+  },
+  {
+    "day": 59,
+    "scheduled_date": "2027-02-19",
+    "kind": "leetcode-style",
+    "title": "Unique Paths",
+    "slug": "unique-paths",
+    "statement": "Count paths in an m by n grid moving only right or down.",
+    "tests": 3
+  },
+  {
+    "day": 60,
+    "scheduled_date": "2027-02-20",
+    "kind": "general",
+    "title": "Generate divisibility labels",
+    "slug": "general-30",
+    "statement": "For 1 to n, replace multiples of 3 with Fizz, 5 with Buzz and both with FizzBuzz.",
+    "tests": 3
+  }
+]

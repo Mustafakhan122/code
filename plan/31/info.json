@@ -1,0 +1,9 @@
+{
+  "day": 31,
+  "scheduled_date": "2027-01-22",
+  "kind": "leetcode-style",
+  "title": "Move Zeroes",
+  "slug": "move-zeroes",
+  "statement": "Return a list with all zeroes moved to the end, keeping other order.",
+  "tests": 3
+}

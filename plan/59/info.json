@@ -1,0 +1,9 @@
+{
+  "day": 59,
+  "scheduled_date": "2027-02-19",
+  "kind": "leetcode-style",
+  "title": "Unique Paths",
+  "slug": "unique-paths",
+  "statement": "Count paths in an m by n grid moving only right or down.",
+  "tests": 3
+}

@@ -1,0 +1,9 @@
+{
+  "day": 15,
+  "scheduled_date": "2027-01-06",
+  "kind": "leetcode-style",
+  "title": "Maximum Subarray",
+  "slug": "maximum-subarray",
+  "statement": "Return the largest sum of a non empty contiguous subarray.",
+  "tests": 3
+}

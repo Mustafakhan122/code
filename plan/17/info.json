@@ -1,0 +1,9 @@
+{
+  "day": 17,
+  "scheduled_date": "2027-01-08",
+  "kind": "leetcode-style",
+  "title": "Climbing Stairs",
+  "slug": "climbing-stairs",
+  "statement": "Count ways to climb n stairs taking 1 or 2 steps.",
+  "tests": 5
+}

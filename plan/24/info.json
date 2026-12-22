@@ -1,0 +1,9 @@
+{
+  "day": 24,
+  "scheduled_date": "2027-01-15",
+  "kind": "general",
+  "title": "Most frequent values",
+  "slug": "general-12",
+  "statement": "Return the k most frequent values in ascending order. The selected set is unique.",
+  "tests": 3
+}

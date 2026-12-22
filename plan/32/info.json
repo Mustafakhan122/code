@@ -1,0 +1,9 @@
+{
+  "day": 32,
+  "scheduled_date": "2027-01-23",
+  "kind": "general",
+  "title": "Days until warmer",
+  "slug": "general-16",
+  "statement": "For every temperature, count days until a strictly warmer temperature or use zero.",
+  "tests": 3
+}

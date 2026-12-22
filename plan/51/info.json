@@ -1,0 +1,9 @@
+{
+  "day": 51,
+  "scheduled_date": "2027-02-11",
+  "kind": "leetcode-style",
+  "title": "Longest Consecutive Sequence",
+  "slug": "longest-consecutive-sequence",
+  "statement": "Return the length of the longest run of consecutive integers.",
+  "tests": 3
+}

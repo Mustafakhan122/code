@@ -1,0 +1,9 @@
+{
+  "day": 9,
+  "scheduled_date": "2026-12-31",
+  "kind": "leetcode-style",
+  "title": "Best Time To Buy And Sell Stock",
+  "slug": "best-time-to-buy-and-sell-stock",
+  "statement": "Given nonempty daily prices, return the maximum profit from one buy followed by one sale on a later day. Return 0 if no profit is possible.",
+  "tests": 4
+}

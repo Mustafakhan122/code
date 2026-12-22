@@ -1,0 +1,9 @@
+{
+  "day": 30,
+  "scheduled_date": "2027-01-21",
+  "kind": "general",
+  "title": "Count land regions",
+  "slug": "general-15",
+  "statement": "Count four-connected regions of 1s in a list of strings with 0s and 1s.",
+  "tests": 4
+}

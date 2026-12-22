@@ -1,0 +1,9 @@
+{
+  "day": 42,
+  "scheduled_date": "2027-02-02",
+  "kind": "general",
+  "title": "Compare letter inventories",
+  "slug": "general-21",
+  "statement": "Return whether two strings contain the same characters with equal counts.",
+  "tests": 3
+}

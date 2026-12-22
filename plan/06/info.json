@@ -1,0 +1,9 @@
+{
+  "day": 6,
+  "scheduled_date": "2026-12-28",
+  "kind": "general",
+  "title": "Move zeros to the end",
+  "slug": "general-03",
+  "statement": "Return a list with all zeros after nonzeros, preserving the order of nonzeros.",
+  "tests": 3
+}

@@ -1,0 +1,9 @@
+{
+  "day": 8,
+  "scheduled_date": "2026-12-30",
+  "kind": "general",
+  "title": "Multiply values except current",
+  "slug": "general-04",
+  "statement": "Return the product of all other elements for every index without division.",
+  "tests": 4
+}

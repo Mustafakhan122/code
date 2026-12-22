@@ -1,0 +1,9 @@
+{
+  "day": 18,
+  "scheduled_date": "2027-01-09",
+  "kind": "general",
+  "title": "Select nonadjacent rewards",
+  "slug": "general-09",
+  "statement": "Return the largest sum of nonadjacent nonnegative values.",
+  "tests": 4
+}

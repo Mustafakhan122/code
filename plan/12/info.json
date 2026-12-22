@@ -1,0 +1,9 @@
+{
+  "day": 12,
+  "scheduled_date": "2027-01-03",
+  "kind": "general",
+  "title": "Choose two container walls",
+  "slug": "general-06",
+  "statement": "Given line heights, maximize distance times the shorter height over all pairs.",
+  "tests": 3
+}

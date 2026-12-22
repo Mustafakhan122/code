@@ -1,0 +1,9 @@
+{
+  "day": 28,
+  "scheduled_date": "2027-01-19",
+  "kind": "general",
+  "title": "Search a shifted sorted list",
+  "slug": "general-14",
+  "statement": "Find a target in a rotated sorted list of distinct integers, or return -1.",
+  "tests": 4
+}

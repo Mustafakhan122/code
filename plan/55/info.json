@@ -1,0 +1,9 @@
+{
+  "day": 55,
+  "scheduled_date": "2027-02-15",
+  "kind": "leetcode-style",
+  "title": "Number Of Islands",
+  "slug": "number-of-islands",
+  "statement": "grid is a list of strings of 1 (land) and 0 (water). Count 4-connected islands.",
+  "tests": 4
+}

@@ -1,0 +1,9 @@
+{
+  "day": 5,
+  "scheduled_date": "2026-12-27",
+  "kind": "leetcode-style",
+  "title": "Contains Duplicate",
+  "slug": "contains-duplicate",
+  "statement": "Return True if any value appears twice in nums.",
+  "tests": 3
+}

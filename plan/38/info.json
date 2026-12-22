@@ -1,0 +1,9 @@
+{
+  "day": 38,
+  "scheduled_date": "2027-01-29",
+  "kind": "general",
+  "title": "Check nested brackets",
+  "slug": "general-19",
+  "statement": "Return whether a string of round, square and curly brackets is correctly nested.",
+  "tests": 6
+}

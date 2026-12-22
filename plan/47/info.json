@@ -1,0 +1,9 @@
+{
+  "day": 47,
+  "scheduled_date": "2027-02-07",
+  "kind": "leetcode-style",
+  "title": "Kth Largest Element",
+  "slug": "kth-largest-element-in-an-array",
+  "statement": "Return the kth largest value in nums.",
+  "tests": 3
+}

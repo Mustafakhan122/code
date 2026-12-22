@@ -1,0 +1,9 @@
+{
+  "day": 34,
+  "scheduled_date": "2027-01-25",
+  "kind": "general",
+  "title": "Count grid paths",
+  "slug": "general-17",
+  "statement": "Count paths through an m by n grid moving only down or right.",
+  "tests": 3
+}

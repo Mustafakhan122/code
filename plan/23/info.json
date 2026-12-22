@@ -1,0 +1,9 @@
+{
+  "day": 23,
+  "scheduled_date": "2027-01-14",
+  "kind": "leetcode-style",
+  "title": "Missing Number",
+  "slug": "missing-number",
+  "statement": "nums has n distinct values from 0..n. Return the missing one.",
+  "tests": 3
+}

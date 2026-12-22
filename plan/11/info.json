@@ -1,0 +1,9 @@
+{
+  "day": 11,
+  "scheduled_date": "2027-01-02",
+  "kind": "leetcode-style",
+  "title": "Valid Palindrome",
+  "slug": "valid-palindrome",
+  "statement": "Ignoring case and non alphanumeric characters, return True if s is a palindrome.",
+  "tests": 4
+}

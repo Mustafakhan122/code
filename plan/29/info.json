@@ -1,0 +1,9 @@
+{
+  "day": 29,
+  "scheduled_date": "2027-01-20",
+  "kind": "leetcode-style",
+  "title": "Longest Common Prefix",
+  "slug": "longest-common-prefix",
+  "statement": "Return the longest common prefix of a non empty list of strings.",
+  "tests": 4
+}

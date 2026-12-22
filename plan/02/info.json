@@ -1,0 +1,9 @@
+{
+  "day": 2,
+  "scheduled_date": "2026-12-24",
+  "kind": "general",
+  "title": "Increment a digit sequence",
+  "slug": "general-01",
+  "statement": "Add one to a nonnegative integer represented by a list of digits.",
+  "tests": 4
+}

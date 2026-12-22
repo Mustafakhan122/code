@@ -1,0 +1,9 @@
+{
+  "day": 39,
+  "scheduled_date": "2027-01-30",
+  "kind": "leetcode-style",
+  "title": "Three Sum",
+  "slug": "3sum",
+  "statement": "Return all distinct triples of values at different indices whose sum is 0. Sort each triple, then sort the list of triples. Use lists, not tuples.",
+  "tests": 3
+}

@@ -1,0 +1,9 @@
+{
+  "day": 57,
+  "scheduled_date": "2027-02-17",
+  "kind": "leetcode-style",
+  "title": "Daily Temperatures",
+  "slug": "daily-temperatures",
+  "statement": "For each temperature in a list, return the number of days until the next strictly warmer day. Use 0 if no warmer day exists.",
+  "tests": 3
+}

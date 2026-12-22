@@ -1,0 +1,9 @@
+{
+  "day": 13,
+  "scheduled_date": "2027-01-04",
+  "kind": "leetcode-style",
+  "title": "Binary Search",
+  "slug": "binary-search",
+  "statement": "Given sorted distinct nums and target, return its index or -1.",
+  "tests": 3
+}

@@ -1,0 +1,9 @@
+{
+  "day": 53,
+  "scheduled_date": "2027-02-13",
+  "kind": "leetcode-style",
+  "title": "Search In Rotated Sorted Array",
+  "slug": "search-in-rotated-sorted-array",
+  "statement": "nums is a rotated sorted array of distinct values. Return the index of target or -1.",
+  "tests": 4
+}

@@ -1,0 +1,9 @@
+{
+  "day": 60,
+  "scheduled_date": "2027-02-20",
+  "kind": "general",
+  "title": "Generate divisibility labels",
+  "slug": "general-30",
+  "statement": "For 1 to n, replace multiples of 3 with Fizz, 5 with Buzz and both with FizzBuzz.",
+  "tests": 3
+}

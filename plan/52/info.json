@@ -1,0 +1,9 @@
+{
+  "day": 52,
+  "scheduled_date": "2027-02-12",
+  "kind": "general",
+  "title": "Count staircase routes",
+  "slug": "general-26",
+  "statement": "Count ways to climb n stairs using steps of one or two.",
+  "tests": 5
+}

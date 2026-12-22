@@ -1,0 +1,9 @@
+{
+  "day": 1,
+  "scheduled_date": "2026-12-23",
+  "kind": "leetcode-style",
+  "title": "Two Sum",
+  "slug": "two-sum",
+  "statement": "Given nums and target, exactly one pair sums to target. Return the two indices in increasing order.",
+  "tests": 5
+}

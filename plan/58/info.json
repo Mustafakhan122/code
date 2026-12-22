@@ -1,0 +1,9 @@
+{
+  "day": 58,
+  "scheduled_date": "2027-02-18",
+  "kind": "general",
+  "title": "Find a missing label",
+  "slug": "general-29",
+  "statement": "Given n distinct labels in 0 through n, return the missing label.",
+  "tests": 3
+}

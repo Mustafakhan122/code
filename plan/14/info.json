@@ -1,0 +1,9 @@
+{
+  "day": 14,
+  "scheduled_date": "2027-01-05",
+  "kind": "general",
+  "title": "Find zero-sum triples",
+  "slug": "general-07",
+  "statement": "Return the distinct sorted triples whose values sum to zero, with the result sorted.",
+  "tests": 3
+}

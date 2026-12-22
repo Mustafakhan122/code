@@ -1,0 +1,9 @@
+{
+  "day": 54,
+  "scheduled_date": "2027-02-14",
+  "kind": "general",
+  "title": "Find an unpaired value",
+  "slug": "general-27",
+  "statement": "All integers occur twice except one. Return the unpaired integer.",
+  "tests": 3
+}

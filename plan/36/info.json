@@ -1,0 +1,9 @@
+{
+  "day": 36,
+  "scheduled_date": "2027-01-27",
+  "kind": "general",
+  "title": "Find a pair with a given total",
+  "slug": "general-18",
+  "statement": "Given integers and a target, return indices of the two values that sum to the target. Exactly one pair exists.",
+  "tests": 5
+}

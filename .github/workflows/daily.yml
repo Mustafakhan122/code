@@ -1,0 +1,55 @@
+name: Daily coding practice
+on:
+  schedule:
+    - cron: '37 15 * * *'
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: Preview without creating a daily file
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: daily-coding-practice
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          persist-credentials: true
+      - name: Prepare today's exercise
+        env:
+          PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview }}
+        run: |
+          if [ "$PREVIEW" = "true" ]; then
+            python3 daily.py --preview
+          else
+            python3 daily.py
+          fi
+      - name: Commit today's files
+        if: github.event_name != 'workflow_dispatch' || inputs.preview == false
+        env:
+          USER_LOGIN: ${{ github.repository_owner }}
+          USER_ID: '315390808'
+        run: |
+          if [ -z "$USER_ID" ]; then
+            echo "::error::Set the PRACTICE_OWNER_ID repository variable."
+            exit 1
+          fi
+          git config user.name "$USER_LOGIN"
+          git config user.email "${USER_ID}+${USER_LOGIN}@users.noreply.github.com"
+          if [ ! -d daily ]; then
+            echo "No daily files to publish."
+            exit 0
+          fi
+          git add daily/
+          if git diff --cached --quiet; then
+            echo "Nothing to publish today."
+            exit 0
+          fi
+          git commit -m "Add daily coding practice"
+          git push

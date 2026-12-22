@@ -1,0 +1,9 @@
+{
+  "day": 50,
+  "scheduled_date": "2027-02-10",
+  "kind": "general",
+  "title": "Best contiguous score",
+  "slug": "general-25",
+  "statement": "Return the largest sum of a nonempty contiguous subarray.",
+  "tests": 3
+}

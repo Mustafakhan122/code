@@ -1,0 +1,9 @@
+{
+  "day": 4,
+  "scheduled_date": "2026-12-26",
+  "kind": "general",
+  "title": "Find a shared starting prefix",
+  "slug": "general-02",
+  "statement": "Return the longest common prefix of a nonempty list of strings.",
+  "tests": 4
+}

@@ -1,0 +1,9 @@
+{
+  "day": 21,
+  "scheduled_date": "2027-01-12",
+  "kind": "leetcode-style",
+  "title": "Majority Element",
+  "slug": "majority-element",
+  "statement": "Return the value appearing more than half the time.",
+  "tests": 3
+}

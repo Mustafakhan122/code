@@ -1,0 +1,9 @@
+{
+  "day": 27,
+  "scheduled_date": "2027-01-18",
+  "kind": "leetcode-style",
+  "title": "Plus One",
+  "slug": "plus-one",
+  "statement": "digits is a non negative integer as a digit list. Add one and return the list.",
+  "tests": 4
+}

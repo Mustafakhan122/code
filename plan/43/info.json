@@ -1,0 +1,9 @@
+{
+  "day": 43,
+  "scheduled_date": "2027-02-03",
+  "kind": "leetcode-style",
+  "title": "House Robber",
+  "slug": "house-robber",
+  "statement": "Given a row of nonnegative numbers, return the maximum sum from a subset of nonadjacent positions.",
+  "tests": 4
+}

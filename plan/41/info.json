@@ -1,0 +1,9 @@
+{
+  "day": 41,
+  "scheduled_date": "2027-02-01",
+  "kind": "leetcode-style",
+  "title": "Coin Change",
+  "slug": "coin-change",
+  "statement": "Given a list of positive coin values and a nonnegative target, return the fewest coins that sum to the target. Reuse is allowed. Return -1 if impossible.",
+  "tests": 4
+}

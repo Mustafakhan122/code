@@ -1,0 +1,9 @@
+{
+  "day": 33,
+  "scheduled_date": "2027-01-24",
+  "kind": "leetcode-style",
+  "title": "Product Of Array Except Self",
+  "slug": "product-of-array-except-self",
+  "statement": "Return a list where item i is the product of all other items. No division.",
+  "tests": 4
+}

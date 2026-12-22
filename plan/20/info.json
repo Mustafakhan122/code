@@ -1,0 +1,9 @@
+{
+  "day": 20,
+  "scheduled_date": "2027-01-11",
+  "kind": "general",
+  "title": "Combine overlapping intervals",
+  "slug": "general-10",
+  "statement": "Merge overlapping or touching intervals and return them sorted.",
+  "tests": 3
+}

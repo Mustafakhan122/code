@@ -1,0 +1,9 @@
+{
+  "day": 35,
+  "scheduled_date": "2027-01-26",
+  "kind": "leetcode-style",
+  "title": "Longest Substring Without Repeating Characters",
+  "slug": "longest-substring-without-repeating-characters",
+  "statement": "Return the length of the longest substring with no repeated character.",
+  "tests": 5
+}
